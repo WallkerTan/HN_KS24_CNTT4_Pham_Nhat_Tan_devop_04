@@ -1,9 +1,9 @@
 # Bài làm DevOps – ShopLite
 
-Họ tên:
-Mã sinh viên:
-Lớp:
-Repository:
+Họ tên: Phạm Nhật Tân
+Mã sinh viên: B24DTCN443
+Lớp:CNTT4
+Repository: https://github.com/WallkerTan/HN_KS24_CNTT4_Pham_Nhat_Tan_devop_04
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
 
