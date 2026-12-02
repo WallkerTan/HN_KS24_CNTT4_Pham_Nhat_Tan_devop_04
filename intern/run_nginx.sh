@@ -1,10 +1,9 @@
 #!/bin/sh
-# Mục 4.1.2 – chạy trang tĩnh bằng image nginx có sẵn. Viết lệnh bên dưới.
-# Script phải chạy được nhiều lần liên tiếp mà không lỗi.
+# Muc 4.1.2 - chay trang tinh bang nginx. Chay lai nhieu lan khong loi.
 
-SCRIPT_DIR "$(cd "$(dirname "$0")" && pwd)"
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 
-docker rm -f web-static 2>/dev/null || true
+docker rm -f web-static >/dev/null 2>&1 || true
 
 docker run -d \
   --name web-static \
@@ -12,4 +11,3 @@ docker run -d \
   -v "$SCRIPT_DIR/site":/usr/share/nginx/html:ro \
   --restart on-failure:3 \
   nginx:1.27-alpine
-
